@@ -122,8 +122,7 @@ SOURCE setup.sql
 
 * The new relationships should be included in their own `.sql` files, following the structure of this repository.
 * The new relationships must be included in the `database` folder. **Do not work in any other folder**
-* `setup.sql` should load the new `.sql` files. Thus, running `setup.sql` should stand up the entire database, including your new relationships
-
+* `setup.sql` should load the new `.sql` files. Thus, running `setup.sql` should stand up the entire database, including your new relationships. **Remember to edit the required `.gitignore` files to accommodate your new `.sql` files**
 * Do not alter `ceta-faculty-phone-office-list--page-01.png` or `ceta-faculty-phone-office-list--page-02.png`.
 
 ---
@@ -299,6 +298,12 @@ For the following, you need to author MySQL commands to address the numbered que
 |      4502 | FALSE     |
 +-----------+-----------+
 ```
+
+### 4. Check Your Work
+
+* Ensure that you’ve edited `.gitignore` to allow for your new relationship `.sql` files
+* Ensure that `setup.sql` loads the required files in the correct order
+* Test all your commands once you’ve carried out the previous two steps
 
 ---
 
